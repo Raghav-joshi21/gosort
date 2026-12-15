@@ -5,8 +5,6 @@
 //https://go.dev/blog/slices-intro
 //https://gobyexample.com/number-parsing
 // AI (ChatGPT): Prompt: "this is the assignment i m doing help me to understand what is required what need to be done and dont tell exact code just guide me how to do if i stuck somewhere"
-// AI (ChatGPT): Prompt: "i m stuck at the for loop explain me what condition to keep so that i get an idea i think we need to take for i <k  while checking the condition that size :=> base"
-// AI (ChatGPT): Prompt: "i m having this build error"
 
 
 package main
@@ -58,6 +56,7 @@ func SplitChunks(nums []int, k int) [][]int {
 	}
 	return chunks
 }
+// AI (ChatGPT): Prompt: "i m stuck at the for loop explain me what condition to keep so that i get an idea i think we need to take for i <k  while checking the condition that size :=> base"
 
 // MergeTwo merges two sorted slices into one new sorted slice.        (grade 6)
 func MergeTwo(a, b []int) []int {
@@ -130,3 +129,4 @@ func ParseNumbers(text string) ([]int, error) {
 	}
 	return nums, nil
 }
+// AI (ChatGPT): Prompt: "i m having this build error"
